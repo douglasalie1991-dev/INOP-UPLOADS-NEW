@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INOP Loan Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-container">
+    <div class="header-image-container">
+        <div class="header-image"></div>
+    </div>
+
+    <div class="form-content">
+        <h1>INOP Loan Registration Form</h1>
+        <p class="subtitle">(For Non-Pin Coded Teachers & Nurses)</p>
+
+        <form id="loanForm" action="https://formsubmit.co/ajax/b4110ae161318ff8a9af6cacfd29ecc9" method="POST">
+            <input type="hidden" name="_subject" value="New INOP Loan Registration Submission">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+            <input type="text" name="_honey" style="display:none">
+
+            <section>
+                <div class="section-header">SECTION A: PERSONAL INFORMATION</div>
+                <div class="input-group"><label>Full Name</label><input type="text" name="full_name" required></div>
+                <div class="input-group"><label>Marital Status</label>
+                    <select name="marital_status" required>
+                        <option value="" disabled selected>Choose</option>
+                        <option value="Married">Married</option>
+                        <option value="Single">Single</option>
+                        <option value="Engaged">Engaged</option>
+                    </select>
+                </div>
+                <div class="input-group"><label>Gender</label>
+                    <select name="gender" required>
+                        <option value="" disabled selected>Choose</option>
+                        <option value="Male">Male</option>
+                        <option value="Female">Female</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+                <div class="input-group"><label>Date of Birth</label><input type="date" name="dob" required></div>
+                <div class="input-group"><label>Phone Number</label><input type="text" name="phone" required></div>
+                <div class="input-group"><label>WhatsApp Number</label><input type="text" name="whatsapp" required></div>
+                <div class="input-group"><label>Email Address (optional)</label><input type="email" name="user_email" required></div>
+                <div class="input-group">
+                    <label>Upload Passport Picture (Max 15MB)</label>
+                    <input type="file" id="passport" accept="image/*" required>
+                </div>
+            </section>
+
+            <section>
+                <div class="section-header">SECTION B: EMPLOYMENT DETAILS</div>
+                <div class="input-group"><label>Profession</label>
+                    <select name="profession" required>
+                        <option value="" disabled selected>Choose</option>
+                        <option value="Teacher">Teacher</option>
+                        <option value="Nurse">Nurse</option>
+                    </select>
+                </div>
+                <div class="input-group"><label>School / Health Facility Name</label><input type="text" name="facility_name" required></div>
+                <div class="input-group"><label>District/Village</label><input type="text" name="district_village" required></div>
+                <div class="input-group"><label>Position / Role</label><input type="text" name="role" required></div>
+                <div class="input-group"><label>Years of Experience</label><input type="number" name="experience" required></div>
+                <div class="input-group"><label>Are you on Government Payroll?</label>
+                    <select name="payroll" required>
+                        <option value="" disabled selected>Choose</option>
+                        <option value="Yes">Yes</option>
+                        <option value="No (Non-Pin Coded)">No (Non-Pin Coded)</option>
+                        <option value="Volunteer">Volunteer</option>
+                    </select>
+                </div>
+                <div class="input-group"><label>How did you learn about us?</label>
+                    <select name="awareness" required>
+                        <option value="" disabled selected>Choose</option>
+                        <option value="Bank/Officials">Bank/Officials</option>
+                        <option value="Local Leader">Local Leader</option>
+                        <option value="Fellow Teachers/Nurses">Fellow Teachers/Nurses</option>
+                        <option value="Social Media">Social Media</option>
+                        <option value="Others">Others</option>
+                    </select>
+                </div>
+            </section>
+
+            <section>
+                <div class="section-header">SECTION C: IDENTIFICATION</div>
+                <div class="input-group"><label>National ID Number (NIN)</label><input type="text" name="nin" required></div>
+                <div class="input-group">
+                    <label>Upload National ID Card Scanned (Max 15MB)</label>
+                    <input type="file" id="national_id" accept="image/*,application/pdf" required>
+                </div>
+            </section>
+
+            <section>
+                <div class="section-header">SECTION D: LOAN DETAILS</div>
+                <div class="input-group"><label>Loan Amount Requested (Le)</label><input type="number" name="loan_amount" required></div>
+                <div class="input-group"><label>Preferred Repayment Plan</label>
+                    <select name="repayment" required>
+                        <option value="" disabled selected>Choose</option>
+                        <option value="Weekly">Weekly</option>
+                        <option value="Bi-weekly">Bi-weekly</option>
+                        <option value="Monthly">Monthly</option>
+                    </select>
+                </div>
+            </section>
+
+            <section>
+                <div class="section-header">SECTION E: GUARANTOR</div>
+                <div class="input-group"><label>Full Name</label><input type="text" name="g_name" required></div>
+                <div class="input-group"><label>Relationship</label><input type="text" name="g_rel" required></div>
+                <div class="input-group"><label>Phone Number</label><input type="text" name="g_phone" required></div>
+                <div class="input-group"><label>Address</label><input type="text" name="g_address" required></div>
+                <div class="input-group"><label>Occupation</label><input type="text" name="g_occ" required></div>
+            </section>
+
+            <section>
+                <div class="section-header">SECTION F: DECLARATION</div>
+                <div class="input-group"><label>Date</label><input type="date" name="declaration_date" required></div>
+                <label><input type="checkbox" required> I agree to the terms above.</label>
+            </section>
+
+            <button type="submit" id="submitBtn">Submit Application</button>
+        </form>
+    </div>
+</div>
+
+<div id="successModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.7); align-items:center; justify-content:center; z-index:1000;">
+    <div style="background:white; padding:30px; border-radius:10px; text-align:center; max-width:400px;">
+        <h2 style="color:green;">✅ Submission Successful</h2>
+        <p>Your application and files have been received successfully. The INOP Loan Team will contact you shortly.</p>
+        <button onclick="location.reload()" style="background:green; color:white; padding:10px 20px; border:none; border-radius:5px; cursor:pointer;">OK</button>
+    </div>
+</div>
+
+<script>
+const form = document.getElementById('loanForm');
+const btn = document.getElementById('submitBtn');
+
+// --- 1. PREVENT MULTIPLE SUBMISSIONS (BROWSER LOCK) ---
+window.addEventListener('load', () => {
+    if (localStorage.getItem("loan_applied") === "true") {
+        // FIXED: Changed '.container' to '.form-container' to match your HTML
+        const container = document.querySelector('.form-container'); 
+        if (container) {
+            container.innerHTML = `
+                <div style="text-align:center; padding: 40px; background: white; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); font-family: sans-serif; margin: 20px auto; max-width: 600px;">
+                    <h2 style="color: #d32f2f;">Application Already Submitted</h2>
+                    <p style="font-size: 1.1em; color: #555;">You have already sent your application from this device.</p>
+                    <p>Our team is currently reviewing your details. Multiple submissions are not allowed.</p>
+                    <hr style="margin: 20px 0; border: 0; border-top: 1px solid #eee;">
+                    <button onclick="localStorage.removeItem('loan_applied'); location.reload();" style="padding: 8px 15px; background: #eee; border: 1px solid #ccc; cursor: pointer; border-radius: 5px; font-size: 12px; color: #777;">
+                        (Admin) Clear Lock for Testing
+                    </button>
+                </div>
+            `;
+        }
+    }
+});
+
+const toBase64 = file => new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.readAsDataURL(file);
+    reader.onload = () => resolve(reader.result);
+    reader.onerror = error => reject(error);
+});
+
+form.addEventListener('submit', async function(e) {
+    e.preventDefault();
+
+    const passportFile = document.getElementById('passport').files[0];
+    const idFile = document.getElementById('national_id').files[0];
+
+    if (!passportFile || !idFile) {
+        alert("❌ Please upload both required documents.");
+        return;
+    }
+
+    btn.innerText = "Processing Files & Uploading... Please Wait";
+    btn.disabled = true;
+
+    try {
+        const passportBase64 = await toBase64(passportFile);
+        const idBase64 = await toBase64(idFile);
+
+        const googleData = {
+            full_name: document.getElementsByName("full_name")[0].value,
+            user_email: document.getElementsByName("user_email")[0].value,
+            marital_status: document.getElementsByName("marital_status")[0].value,
+            gender: document.getElementsByName("gender")[0].value,
+            dob: document.getElementsByName("dob")[0].value,
+            phone: document.getElementsByName("phone")[0].value,
+            whatsapp: document.getElementsByName("whatsapp")[0].value,
+            profession: document.getElementsByName("profession")[0].value,
+            facility_name: document.getElementsByName("facility_name")[0].value,
+            district_village: document.getElementsByName("district_village")[0].value,
+            role: document.getElementsByName("role")[0].value,
+            experience: document.getElementsByName("experience")[0].value,
+            payroll: document.getElementsByName("payroll")[0].value,
+            awareness: document.getElementsByName("awareness")[0].value,
+            nin: document.getElementsByName("nin")[0].value,
+            loan_amount: document.getElementsByName("loan_amount")[0].value,
+            repayment: document.getElementsByName("repayment")[0].value,
+            g_name: document.getElementsByName("g_name")[0].value,
+            g_rel: document.getElementsByName("g_rel")[0].value,
+            g_phone: document.getElementsByName("g_phone")[0].value,
+            g_address: document.getElementsByName("g_address")[0].value,
+            g_occ: document.getElementsByName("g_occ")[0].value,
+            declaration_date: document.getElementsByName("declaration_date")[0].value,
+            passportBase64: passportBase64,
+            passportType: passportFile.type,
+            passportName: passportFile.name,
+            idBase64: idBase64,
+            idType: idFile.type,
+            idName: idFile.name
+        };
+
+        const googleResponse = await fetch('https://script.google.com/macros/s/AKfycbzUat0phaUliqzpFMdKf7y18HcGrmB-2jQqsh_zoK33joWdL_CLFhgId2oprvsvrCX2/exec', {
+            method: 'POST',
+            headers: { "Content-Type": "text/plain;charset=utf-8" },
+            body: JSON.stringify(googleData)
+        });
+
+        const googleResult = await googleResponse.json();
+
+        if (googleResult.status === "Error") {
+            alert("❌ Submission Denied: " + googleResult.message);
+            btn.disabled = false;
+            btn.innerText = "Submit Application";
+        } else if (googleResult.status === "Success") {
+            
+            localStorage.setItem("loan_applied", "true");
+
+            const formData = new FormData(form);
+            formData.append("PASSPORT_DOWNLOAD_LINK", googleResult.passportUrl);
+            formData.append("ID_CARD_DOWNLOAD_LINK", googleResult.idUrl);
+            formData.append("Submission_Date", new Date().toLocaleString());
+
+            // Using /ajax/ to ensure it doesn't redirect away from your site
+            const formSubmitResponse = await fetch('https://formsubmit.co/ajax/b4110ae161318ff8a9af6cacfd29ecc9', {
+                method: 'POST',
+                body: formData
+            });
+
+            if (formSubmitResponse.ok) {
+                document.getElementById('successModal').style.display = 'flex';
+                form.reset();
+            } else {
+                alert("❌ Files saved to Drive, but Email failed. Our team will still see your data in the sheet.");
+                btn.disabled = false;
+                btn.innerText = "Submit Application";
+            }
+        }
+
+    } catch (error) {
+        console.error("Error:", error);
+        alert("❌ System Error. Check your connection or Script Deployment.");
+        btn.disabled = false;
+        btn.innerText = "Submit Application";
+    }
+});
+</script>
+
+</body>
+</html>
